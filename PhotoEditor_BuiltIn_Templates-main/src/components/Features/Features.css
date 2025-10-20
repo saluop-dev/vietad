@@ -1,0 +1,78 @@
+.features-section {
+  padding: 4rem 2rem;
+  background: #f9fafb;
+
+  width: 100%;            /* ✅ Use 100% instead of 100vw to avoid overflow */
+  margin: 0;               /* ✅ Reset any offset */
+}
+
+.features-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-bottom: 3rem;
+
+  max-width: 1200px;       /* ✅ Keep content centered */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;         /* ✅ added border */
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+
+  display: flex;                     /* ✅ center all content vertically */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-icon {
+  width: 3rem;
+  height: 3rem;
+  background: rgba(37, 99, 235, 0.1);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;                /* ✅ spacing below icon */
+}
+
+.feature-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-align: center;                 /* ✅ ensure title centered */
+}
+
+.feature-description {
+  font-size: 0.9rem;
+  color: #4b5563;
+  line-height: 1.4;
+  text-align: center;                 /* ✅ center description too */
+}
+
+.shipping-card {
+  background: #f3f4f6;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  text-align: center;
+}
+
+.shipping-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.shipping-card p {
+  color: #4b5563;
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
